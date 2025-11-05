@@ -1,0 +1,72 @@
+[24-May-2025 16:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/laltktyh/lalteer.com/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/view.php on line 17
+[24-May-2025 16:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/session.php on line 21
+[24-May-2025 16:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/services.php on line 18
+[24-May-2025 16:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/filesystems.php on line 16
+[24-May-2025 16:41:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/mail.php on line 19
+[09-Jul-2025 03:43:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/cache.php on line 21
+[19-Sep-2025 12:37:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/mail.php on line 19
+[19-Sep-2025 12:37:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/services.php on line 18
+[19-Sep-2025 12:37:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/queue.php on line 16
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/cache.php on line 21
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/session.php on line 21
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/app.php on line 16
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/filesystems.php on line 16
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/broadcasting.php on line 18
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/database.php on line 18
+[19-Sep-2025 12:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/laltktyh/lalteer.com/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/view.php on line 17
+[22-Sep-2025 22:20:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/queue.php on line 16
+[20-Oct-2025 05:44:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/laltktyh/lalteer.com/config/cache.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/laltktyh/lalteer.com/config/cache.php on line 21
